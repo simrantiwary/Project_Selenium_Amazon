@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [Amazon Automation Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="2" parallel="tests" name="Cart Module(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="tests.AddToCartTest">
+        <methods>
+          <include name="verifyAddToCartFunctionality"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- tests.AddToCartTest -->
+    </classes>
+  </test> <!-- Cart Module(failed) -->
+  <test thread-count="2" parallel="tests" name="Search Module(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="tests.SearchTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="verifySearchResults" invocation-numbers="0 1 2"/>
+        </methods>
+      </class> <!-- tests.SearchTest -->
+    </classes>
+  </test> <!-- Search Module(failed) -->
+</suite> <!-- Failed suite [Amazon Automation Suite] -->

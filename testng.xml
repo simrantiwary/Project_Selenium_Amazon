@@ -1,0 +1,21 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Amazon Automation Suite" parallel="tests" thread-count="2">
+<listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+
+    <test name="Search Module">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.SearchTest"/>
+        </classes>
+    </test>
+
+    <test name="Cart Module">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.AddToCartTest"/>
+        </classes>
+    </test>
+
+</suite>
