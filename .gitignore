@@ -1,0 +1,35 @@
+# Maven build output
+/target/
+
+# Eclipse specific files
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA (if you ever open it there)
+.idea/
+*.iml
+
+# Test outputs and screenshots
+/test-output/
+/screenshots/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Surefire reports (can regenerate via Maven)
+surefire-reports/
+
+# Extent report outputs (if saved locally)
+extent-reports/
+
+# Local environment config (if any)
+config.properties
