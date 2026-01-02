@@ -5,6 +5,8 @@ import org.apache.logging.log4j.Logger;
 import org.testng.annotations.Parameters;
 import org.openqa.selenium.WebDriver;
 import org.testng.annotations.*;
+import org.testng.annotations.Optional;
+
 
 public class BaseTest {
     protected WebDriver driver;
