@@ -1,9 +1,10 @@
 package base;
 
-import org.openqa.selenium.WebDriver;
-import org.testng.annotations.*;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
+import org.testng.annotations.Parameters;
+import org.openqa.selenium.WebDriver;
+import org.testng.annotations.*;
 
 public class BaseTest {
     protected WebDriver driver;
